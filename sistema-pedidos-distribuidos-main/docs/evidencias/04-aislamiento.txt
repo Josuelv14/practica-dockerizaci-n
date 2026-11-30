@@ -1,5 +1,42 @@
-Evidencia no ejecutada: Docker no está disponible en el entorno de ejecución
-(el comando `docker` no fue encontrado).
+﻿**********************
+Inicio de la transcripción de Windows PowerShell
+Hora de inicio: 20261130121355
+Nombre de usuario: DESKTOP-L1JIHF4\USER
+Usuario RunAs: DESKTOP-L1JIHF4\USER
+Nombre de la configuración: 
+Máquina: DESKTOP-L1JIHF4 (Microsoft Windows NT 10.0.26200.0)
+Aplicación host: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -ExecutionPolicy Bypass -File .\scripts\evidencia\04-aislamiento.ps1
+Id. de proceso: 9152
+PSVersion: 5.1.26100.9818
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.9818
+BuildVersion: 10.0.26100.9818
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+=== Levantamiento con 2 replicas ===
 
-El script registra docker compose ps, intentos desde el host a 50051, 50052 y
-5432, alcance desde api a billing, kitchen y db, y id de los procesos propios.
+
+=== Puertos desde el host ===
+host localhost:50051 -> NO alcanzable
+host localhost:50052 -> NO alcanzable
+host localhost:5432 -> NO alcanzable
+=== Alcance desde contenedor api ===
+
+=== Usuarios de los procesos propios ===
+--- api
+
+--- billing
+
+--- kitchen
+
+--- db
+
+--- proxy
+
+**********************
+Fin de la transcripción de Windows PowerShell
+Hora de finalización: 20261130121404
+**********************

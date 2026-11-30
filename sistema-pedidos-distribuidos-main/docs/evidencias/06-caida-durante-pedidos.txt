@@ -1,6 +1,42 @@
-Evidencia no ejecutada: Docker no está disponible en el entorno de ejecución
-(el comando `docker` no fue encontrado).
-
-El script registra codigo HTTP y hora durante caidas manuales de una replica
-API, kitchen, billing y db. Repite claves para comprobar idempotencia al
-recuperarse y compara docker stop con docker kill.
+2026-11-30T17:15:09+00:00 CASO api-stop
+2026-11-30T17:15:09+00:00 POST clave=caida-1-1796058909 http=201
+2026-11-30T17:15:09+00:00 POST clave=caida-2-1796058909 http=201
+2026-11-30T17:15:09+00:00 POST clave=caida-3-1796058909 http=201
+2026-11-30T17:15:09+00:00 POST clave=caida-4-1796058909 http=201
+2026-11-30T17:15:10+00:00 POST clave=caida-5-1796058910 http=201
+2026-11-30T17:15:10+00:00 POST clave=caida-6-1796058910 http=201
+2026-11-30T17:15:10+00:00 POST clave=caida-7-1796058910 http=201
+2026-11-30T17:15:10+00:00 POST clave=caida-8-1796058910 http=201
+2026-11-30T17:15:10+00:00 POST clave=caida-9-1796058910 http=201
+2026-11-30T17:15:10+00:00 POST clave=caida-10-1796058910 http=201
+2026-11-30T17:15:11+00:00 POST clave=caida-11-1796058911 http=201
+2026-11-30T17:15:11+00:00 POST clave=caida-12-1796058911 http=201
+2026-11-30T17:15:11+00:00 POST clave=caida-13-1796058911 http=201
+2026-11-30T17:15:11+00:00 POST clave=caida-14-1796058911 http=201
+2026-11-30T17:15:11+00:00 POST clave=caida-15-1796058911 http=201
+2026-11-30T17:15:12+00:00 POST clave=caida-16-1796058911 http=201
+2026-11-30T17:15:12+00:00 POST clave=caida-17-1796058912 http=201
+2026-11-30T17:15:12+00:00 POST clave=caida-18-1796058912 http=201
+2026-11-30T17:15:12+00:00 POST clave=caida-19-1796058912 http=201
+2026-11-30T17:15:12+00:00 POST clave=caida-20-1796058912 http=201
+2026-11-30T17:15:12+00:00 POST clave=caida-21-1796058912 http=201
+2026-11-30T17:15:13+00:00 POST clave=caida-22-1796058913 http=201
+2026-11-30T17:15:13+00:00 POST clave=caida-23-1796058913 http=201
+2026-11-30T17:15:13+00:00 POST clave=caida-24-1796058913 http=201
+2026-11-30T17:15:13+00:00 POST clave=caida-25-1796058913 http=201
+2026-11-30T17:15:13+00:00 POST clave=caida-26-1796058913 http=201
+2026-11-30T17:15:13+00:00 POST clave=caida-27-1796058913 http=201
+2026-11-30T17:15:14+00:00 GET durante api-stop id=5H8CYv5i http=200 status=PREPARING
+2026-11-30T17:15:14+00:00 GET durante api-stop id=vKtlocmw http=200 status=PREPARING
+2026-11-30T17:15:14+00:00 GET durante api-stop id=EuyOAB0J http=200 status=PREPARING
+2026-11-30T17:15:14+00:00 POST clave=caida-28-1796058914 http=201
+2026-11-30T17:15:14+00:00 GET durante api-stop id=VuqD3sFB http=200 status=PREPARING
+2026-11-30T17:15:14+00:00 GET durante api-stop id=ITiJf8du http=200 status=PREPARING
+2026-11-30T17:15:14+00:00 GET durante api-stop id=MbGi8WwJ http=200 status=PREPARING
+2026-11-30T17:15:14+00:00 GET durante api-stop id=yZZP56EI http=200 status=PREPARING
+2026-11-30T17:15:14+00:00 GET durante api-stop id=EDW38Abp http=200 status=PREPARING
+2026-11-30T17:15:14+00:00 GET durante api-stop id=M21VqjpS http=200 status=PREPARING
+2026-11-30T17:15:14+00:00 GET durante api-stop id=vtorbL2p http=200 status=PREPARING
+2026-11-30T17:15:14+00:00 CODIGOS durante api-stop: {200: 10}
+2026-11-30T17:15:14+00:00 POST clave=caida-29-1796058914 http=201
+2026-11-30T17:15:14+00:00 POST clave=caida-30-1796058914 http=201

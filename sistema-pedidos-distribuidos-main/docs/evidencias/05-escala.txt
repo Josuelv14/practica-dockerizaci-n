@@ -1,5 +1,86 @@
-Evidencia no ejecutada: Docker no está disponible en el entorno de ejecución
-(el comando `docker` no fue encontrado).
+﻿**********************
+Inicio de la transcripción de Windows PowerShell
+Hora de inicio: 20261130121418
+Nombre de usuario: DESKTOP-L1JIHF4\USER
+Usuario RunAs: DESKTOP-L1JIHF4\USER
+Nombre de la configuración: 
+Máquina: DESKTOP-L1JIHF4 (Microsoft Windows NT 10.0.26200.0)
+Aplicación host: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -ExecutionPolicy Bypass -File .\scripts\evidencia\05-escala.ps1
+Id. de proceso: 19968
+PSVersion: 5.1.26100.9818
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.9818
+BuildVersion: 10.0.26100.9818
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+=== Escala: 2 replicas ===
 
-El script ejecuta 30 solicitudes con 2 replicas y 30 con 3 replicas, mostrando
-X-Upstream-Addr en cada respuesta.
+peticion=1 x-upstream-addr=172.19.0.2:8000
+peticion=2 x-upstream-addr=172.19.0.2:8000
+peticion=3 x-upstream-addr=172.19.0.2:8000
+peticion=4 x-upstream-addr=172.19.0.3:8000
+peticion=5 x-upstream-addr=172.19.0.2:8000
+peticion=6 x-upstream-addr=172.19.0.2:8000
+peticion=7 x-upstream-addr=172.19.0.2:8000
+peticion=8 x-upstream-addr=172.19.0.2:8000
+peticion=9 x-upstream-addr=172.19.0.3:8000
+peticion=10 x-upstream-addr=172.19.0.3:8000
+peticion=11 x-upstream-addr=172.19.0.2:8000
+peticion=12 x-upstream-addr=172.19.0.3:8000
+peticion=13 x-upstream-addr=172.19.0.2:8000
+peticion=14 x-upstream-addr=172.19.0.3:8000
+peticion=15 x-upstream-addr=172.19.0.2:8000
+peticion=16 x-upstream-addr=172.19.0.2:8000
+peticion=17 x-upstream-addr=172.19.0.2:8000
+peticion=18 x-upstream-addr=172.19.0.3:8000
+peticion=19 x-upstream-addr=172.19.0.3:8000
+peticion=20 x-upstream-addr=172.19.0.2:8000
+peticion=21 x-upstream-addr=172.19.0.3:8000
+peticion=22 x-upstream-addr=172.19.0.2:8000
+peticion=23 x-upstream-addr=172.19.0.3:8000
+peticion=24 x-upstream-addr=172.19.0.2:8000
+peticion=25 x-upstream-addr=172.19.0.2:8000
+peticion=26 x-upstream-addr=172.19.0.3:8000
+peticion=27 x-upstream-addr=172.19.0.3:8000
+peticion=28 x-upstream-addr=172.19.0.3:8000
+peticion=29 x-upstream-addr=172.19.0.2:8000
+peticion=30 x-upstream-addr=172.19.0.2:8000
+=== Escala: 3 replicas ===
+
+peticion=1 x-upstream-addr=172.19.0.2:8000
+peticion=2 x-upstream-addr=172.19.0.2:8000
+peticion=3 x-upstream-addr=172.19.0.3:8000
+peticion=4 x-upstream-addr=172.19.0.3:8000
+peticion=5 x-upstream-addr=172.19.0.3:8000
+peticion=6 x-upstream-addr=172.19.0.3:8000
+peticion=7 x-upstream-addr=172.19.0.2:8000
+peticion=8 x-upstream-addr=172.19.0.3:8000
+peticion=9 x-upstream-addr=172.19.0.2:8000
+peticion=10 x-upstream-addr=172.19.0.2:8000
+peticion=11 x-upstream-addr=172.19.0.3:8000
+peticion=12 x-upstream-addr=172.19.0.5:8000
+peticion=13 x-upstream-addr=172.19.0.2:8000
+peticion=14 x-upstream-addr=172.19.0.2:8000
+peticion=15 x-upstream-addr=172.19.0.3:8000
+peticion=16 x-upstream-addr=172.19.0.2:8000
+peticion=17 x-upstream-addr=172.19.0.2:8000
+peticion=18 x-upstream-addr=172.19.0.5:8000
+peticion=19 x-upstream-addr=172.19.0.3:8000
+peticion=20 x-upstream-addr=172.19.0.2:8000
+peticion=21 x-upstream-addr=172.19.0.5:8000
+peticion=22 x-upstream-addr=172.19.0.3:8000
+peticion=23 x-upstream-addr=172.19.0.2:8000
+peticion=24 x-upstream-addr=172.19.0.3:8000
+peticion=25 x-upstream-addr=172.19.0.5:8000
+peticion=26 x-upstream-addr=172.19.0.5:8000
+peticion=27 x-upstream-addr=172.19.0.5:8000
+peticion=28 x-upstream-addr=172.19.0.5:8000
+peticion=29 x-upstream-addr=172.19.0.5:8000
+peticion=30 x-upstream-addr=172.19.0.2:8000
+**********************
+Fin de la transcripción de Windows PowerShell
+Hora de finalización: 20261130121426
+**********************

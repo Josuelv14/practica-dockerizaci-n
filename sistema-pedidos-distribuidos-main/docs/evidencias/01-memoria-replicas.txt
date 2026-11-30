@@ -1,0 +1,282 @@
+﻿**********************
+Inicio de la transcripción de Windows PowerShell
+Hora de inicio: 20261130120512
+Nombre de usuario: DESKTOP-L1JIHF4\USER
+Usuario RunAs: DESKTOP-L1JIHF4\USER
+Nombre de la configuración: 
+Máquina: DESKTOP-L1JIHF4 (Microsoft Windows NT 10.0.26200.0)
+Aplicación host: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -ExecutionPolicy Bypass -File .\scripts\evidencia\01-memoria-replicas.ps1
+Id. de proceso: 4400
+PSVersion: 5.1.26100.9818
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.9818
+BuildVersion: 10.0.26100.9818
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+=== Levantamiento con 2 replicas API ===
+
+=== Creacion y consultas repetidas ===
+POST clave=memoria-0-00000000 id=wmMncCVP status=201 upstream=172.18.0.2:8000
+POST clave=memoria-1-00000001 id=FQ7lZYhA status=201 upstream=172.18.0.3:8000
+POST clave=memoria-2-00000002 id=bIycXND9 status=201 upstream=172.18.0.3:8000
+POST clave=memoria-3-00000003 id=Sz9L4F2d status=201 upstream=172.18.0.3:8000
+POST clave=memoria-4-00000004 id=bUgH28nO status=201 upstream=172.18.0.3:8000
+POST clave=memoria-5-00000005 id=tiGuz4YR status=201 upstream=172.18.0.2:8000
+POST clave=memoria-6-00000006 id=lOiJ6kQt status=201 upstream=172.18.0.2:8000
+POST clave=memoria-7-00000007 id=QffwacbT status=201 upstream=172.18.0.2:8000
+POST clave=memoria-8-00000008 id=cn8TyWqr status=201 upstream=172.18.0.2:8000
+POST clave=memoria-9-00000009 id=GmrGxRKY status=201 upstream=172.18.0.3:8000
+POST clave=memoria-10-00000010 id=ea1tdgls status=201 upstream=172.18.0.2:8000
+POST clave=memoria-11-00000011 id=0AD2CC0y status=201 upstream=172.18.0.3:8000
+GET id=wmMncCVP intento=1 status=200 upstream=172.18.0.2:8000
+GET id=wmMncCVP intento=2 status=200 upstream=172.18.0.2:8000
+GET id=wmMncCVP intento=3 status=200 upstream=172.18.0.3:8000
+GET id=wmMncCVP intento=4 status=200 upstream=172.18.0.2:8000
+GET id=wmMncCVP intento=5 status=200 upstream=172.18.0.3:8000
+GET id=wmMncCVP intento=6 status=200 upstream=172.18.0.3:8000
+GET id=wmMncCVP intento=7 status=200 upstream=172.18.0.3:8000
+GET id=wmMncCVP intento=8 status=200 upstream=172.18.0.2:8000
+GET id=wmMncCVP intento=9 status=200 upstream=172.18.0.3:8000
+GET id=wmMncCVP intento=10 status=200 upstream=172.18.0.3:8000
+GET id=wmMncCVP intento=11 status=200 upstream=172.18.0.2:8000
+GET id=wmMncCVP intento=12 status=200 upstream=172.18.0.2:8000
+GET id=wmMncCVP intento=13 status=200 upstream=172.18.0.3:8000
+GET id=wmMncCVP intento=14 status=200 upstream=172.18.0.3:8000
+GET id=wmMncCVP intento=15 status=200 upstream=172.18.0.3:8000
+GET id=wmMncCVP intento=16 status=200 upstream=172.18.0.3:8000
+GET id=wmMncCVP intento=17 status=200 upstream=172.18.0.2:8000
+GET id=wmMncCVP intento=18 status=200 upstream=172.18.0.2:8000
+GET id=wmMncCVP intento=19 status=200 upstream=172.18.0.2:8000
+GET id=wmMncCVP intento=20 status=200 upstream=172.18.0.2:8000
+GET id=FQ7lZYhA intento=1 status=200 upstream=172.18.0.2:8000
+GET id=FQ7lZYhA intento=2 status=200 upstream=172.18.0.3:8000
+GET id=FQ7lZYhA intento=3 status=200 upstream=172.18.0.3:8000
+GET id=FQ7lZYhA intento=4 status=200 upstream=172.18.0.3:8000
+GET id=FQ7lZYhA intento=5 status=200 upstream=172.18.0.3:8000
+GET id=FQ7lZYhA intento=6 status=200 upstream=172.18.0.2:8000
+GET id=FQ7lZYhA intento=7 status=200 upstream=172.18.0.3:8000
+GET id=FQ7lZYhA intento=8 status=200 upstream=172.18.0.2:8000
+GET id=FQ7lZYhA intento=9 status=200 upstream=172.18.0.3:8000
+GET id=FQ7lZYhA intento=10 status=200 upstream=172.18.0.2:8000
+GET id=FQ7lZYhA intento=11 status=200 upstream=172.18.0.3:8000
+GET id=FQ7lZYhA intento=12 status=200 upstream=172.18.0.2:8000
+GET id=FQ7lZYhA intento=13 status=200 upstream=172.18.0.2:8000
+GET id=FQ7lZYhA intento=14 status=200 upstream=172.18.0.2:8000
+GET id=FQ7lZYhA intento=15 status=200 upstream=172.18.0.3:8000
+GET id=FQ7lZYhA intento=16 status=200 upstream=172.18.0.2:8000
+GET id=FQ7lZYhA intento=17 status=200 upstream=172.18.0.3:8000
+GET id=FQ7lZYhA intento=18 status=200 upstream=172.18.0.3:8000
+GET id=FQ7lZYhA intento=19 status=200 upstream=172.18.0.2:8000
+GET id=FQ7lZYhA intento=20 status=200 upstream=172.18.0.2:8000
+GET id=bIycXND9 intento=1 status=200 upstream=172.18.0.2:8000
+GET id=bIycXND9 intento=2 status=200 upstream=172.18.0.2:8000
+GET id=bIycXND9 intento=3 status=200 upstream=172.18.0.3:8000
+GET id=bIycXND9 intento=4 status=200 upstream=172.18.0.2:8000
+GET id=bIycXND9 intento=5 status=200 upstream=172.18.0.2:8000
+GET id=bIycXND9 intento=6 status=200 upstream=172.18.0.3:8000
+GET id=bIycXND9 intento=7 status=200 upstream=172.18.0.3:8000
+GET id=bIycXND9 intento=8 status=200 upstream=172.18.0.3:8000
+GET id=bIycXND9 intento=9 status=200 upstream=172.18.0.3:8000
+GET id=bIycXND9 intento=10 status=200 upstream=172.18.0.3:8000
+GET id=bIycXND9 intento=11 status=200 upstream=172.18.0.3:8000
+GET id=bIycXND9 intento=12 status=200 upstream=172.18.0.3:8000
+GET id=bIycXND9 intento=13 status=200 upstream=172.18.0.3:8000
+GET id=bIycXND9 intento=14 status=200 upstream=172.18.0.3:8000
+GET id=bIycXND9 intento=15 status=200 upstream=172.18.0.2:8000
+GET id=bIycXND9 intento=16 status=200 upstream=172.18.0.3:8000
+GET id=bIycXND9 intento=17 status=200 upstream=172.18.0.3:8000
+GET id=bIycXND9 intento=18 status=200 upstream=172.18.0.3:8000
+GET id=bIycXND9 intento=19 status=200 upstream=172.18.0.3:8000
+GET id=bIycXND9 intento=20 status=200 upstream=172.18.0.3:8000
+GET id=Sz9L4F2d intento=1 status=200 upstream=172.18.0.3:8000
+GET id=Sz9L4F2d intento=2 status=200 upstream=172.18.0.2:8000
+GET id=Sz9L4F2d intento=3 status=200 upstream=172.18.0.2:8000
+GET id=Sz9L4F2d intento=4 status=200 upstream=172.18.0.3:8000
+GET id=Sz9L4F2d intento=5 status=200 upstream=172.18.0.3:8000
+GET id=Sz9L4F2d intento=6 status=200 upstream=172.18.0.2:8000
+GET id=Sz9L4F2d intento=7 status=200 upstream=172.18.0.3:8000
+GET id=Sz9L4F2d intento=8 status=200 upstream=172.18.0.2:8000
+GET id=Sz9L4F2d intento=9 status=200 upstream=172.18.0.3:8000
+GET id=Sz9L4F2d intento=10 status=200 upstream=172.18.0.2:8000
+GET id=Sz9L4F2d intento=11 status=200 upstream=172.18.0.2:8000
+GET id=Sz9L4F2d intento=12 status=200 upstream=172.18.0.2:8000
+GET id=Sz9L4F2d intento=13 status=200 upstream=172.18.0.3:8000
+GET id=Sz9L4F2d intento=14 status=200 upstream=172.18.0.3:8000
+GET id=Sz9L4F2d intento=15 status=200 upstream=172.18.0.2:8000
+GET id=Sz9L4F2d intento=16 status=200 upstream=172.18.0.3:8000
+GET id=Sz9L4F2d intento=17 status=200 upstream=172.18.0.2:8000
+GET id=Sz9L4F2d intento=18 status=200 upstream=172.18.0.3:8000
+GET id=Sz9L4F2d intento=19 status=200 upstream=172.18.0.3:8000
+GET id=Sz9L4F2d intento=20 status=200 upstream=172.18.0.3:8000
+GET id=bUgH28nO intento=1 status=200 upstream=172.18.0.2:8000
+GET id=bUgH28nO intento=2 status=200 upstream=172.18.0.2:8000
+GET id=bUgH28nO intento=3 status=200 upstream=172.18.0.2:8000
+GET id=bUgH28nO intento=4 status=200 upstream=172.18.0.3:8000
+GET id=bUgH28nO intento=5 status=200 upstream=172.18.0.2:8000
+GET id=bUgH28nO intento=6 status=200 upstream=172.18.0.2:8000
+GET id=bUgH28nO intento=7 status=200 upstream=172.18.0.2:8000
+GET id=bUgH28nO intento=8 status=200 upstream=172.18.0.3:8000
+GET id=bUgH28nO intento=9 status=200 upstream=172.18.0.2:8000
+GET id=bUgH28nO intento=10 status=200 upstream=172.18.0.2:8000
+GET id=bUgH28nO intento=11 status=200 upstream=172.18.0.2:8000
+GET id=bUgH28nO intento=12 status=200 upstream=172.18.0.3:8000
+GET id=bUgH28nO intento=13 status=200 upstream=172.18.0.2:8000
+GET id=bUgH28nO intento=14 status=200 upstream=172.18.0.2:8000
+GET id=bUgH28nO intento=15 status=200 upstream=172.18.0.2:8000
+GET id=bUgH28nO intento=16 status=200 upstream=172.18.0.3:8000
+GET id=bUgH28nO intento=17 status=200 upstream=172.18.0.2:8000
+GET id=bUgH28nO intento=18 status=200 upstream=172.18.0.2:8000
+GET id=bUgH28nO intento=19 status=200 upstream=172.18.0.3:8000
+GET id=bUgH28nO intento=20 status=200 upstream=172.18.0.3:8000
+GET id=tiGuz4YR intento=1 status=200 upstream=172.18.0.3:8000
+GET id=tiGuz4YR intento=2 status=200 upstream=172.18.0.2:8000
+GET id=tiGuz4YR intento=3 status=200 upstream=172.18.0.3:8000
+GET id=tiGuz4YR intento=4 status=200 upstream=172.18.0.2:8000
+GET id=tiGuz4YR intento=5 status=200 upstream=172.18.0.3:8000
+GET id=tiGuz4YR intento=6 status=200 upstream=172.18.0.2:8000
+GET id=tiGuz4YR intento=7 status=200 upstream=172.18.0.2:8000
+GET id=tiGuz4YR intento=8 status=200 upstream=172.18.0.2:8000
+GET id=tiGuz4YR intento=9 status=200 upstream=172.18.0.3:8000
+GET id=tiGuz4YR intento=10 status=200 upstream=172.18.0.3:8000
+GET id=tiGuz4YR intento=11 status=200 upstream=172.18.0.3:8000
+GET id=tiGuz4YR intento=12 status=200 upstream=172.18.0.2:8000
+GET id=tiGuz4YR intento=13 status=200 upstream=172.18.0.2:8000
+GET id=tiGuz4YR intento=14 status=200 upstream=172.18.0.3:8000
+GET id=tiGuz4YR intento=15 status=200 upstream=172.18.0.3:8000
+GET id=tiGuz4YR intento=16 status=200 upstream=172.18.0.2:8000
+GET id=tiGuz4YR intento=17 status=200 upstream=172.18.0.2:8000
+GET id=tiGuz4YR intento=18 status=200 upstream=172.18.0.2:8000
+GET id=tiGuz4YR intento=19 status=200 upstream=172.18.0.3:8000
+GET id=tiGuz4YR intento=20 status=200 upstream=172.18.0.2:8000
+GET id=lOiJ6kQt intento=1 status=200 upstream=172.18.0.3:8000
+GET id=lOiJ6kQt intento=2 status=200 upstream=172.18.0.2:8000
+GET id=lOiJ6kQt intento=3 status=200 upstream=172.18.0.2:8000
+GET id=lOiJ6kQt intento=4 status=200 upstream=172.18.0.3:8000
+GET id=lOiJ6kQt intento=5 status=200 upstream=172.18.0.3:8000
+GET id=lOiJ6kQt intento=6 status=200 upstream=172.18.0.2:8000
+GET id=lOiJ6kQt intento=7 status=200 upstream=172.18.0.3:8000
+GET id=lOiJ6kQt intento=8 status=200 upstream=172.18.0.2:8000
+GET id=lOiJ6kQt intento=9 status=200 upstream=172.18.0.2:8000
+GET id=lOiJ6kQt intento=10 status=200 upstream=172.18.0.3:8000
+GET id=lOiJ6kQt intento=11 status=200 upstream=172.18.0.3:8000
+GET id=lOiJ6kQt intento=12 status=200 upstream=172.18.0.3:8000
+GET id=lOiJ6kQt intento=13 status=200 upstream=172.18.0.3:8000
+GET id=lOiJ6kQt intento=14 status=200 upstream=172.18.0.2:8000
+GET id=lOiJ6kQt intento=15 status=200 upstream=172.18.0.2:8000
+GET id=lOiJ6kQt intento=16 status=200 upstream=172.18.0.2:8000
+GET id=lOiJ6kQt intento=17 status=200 upstream=172.18.0.3:8000
+GET id=lOiJ6kQt intento=18 status=200 upstream=172.18.0.2:8000
+GET id=lOiJ6kQt intento=19 status=200 upstream=172.18.0.3:8000
+GET id=lOiJ6kQt intento=20 status=200 upstream=172.18.0.3:8000
+GET id=QffwacbT intento=1 status=200 upstream=172.18.0.2:8000
+GET id=QffwacbT intento=2 status=200 upstream=172.18.0.2:8000
+GET id=QffwacbT intento=3 status=200 upstream=172.18.0.2:8000
+GET id=QffwacbT intento=4 status=200 upstream=172.18.0.3:8000
+GET id=QffwacbT intento=5 status=200 upstream=172.18.0.2:8000
+GET id=QffwacbT intento=6 status=200 upstream=172.18.0.3:8000
+GET id=QffwacbT intento=7 status=200 upstream=172.18.0.3:8000
+GET id=QffwacbT intento=8 status=200 upstream=172.18.0.3:8000
+GET id=QffwacbT intento=9 status=200 upstream=172.18.0.2:8000
+GET id=QffwacbT intento=10 status=200 upstream=172.18.0.3:8000
+GET id=QffwacbT intento=11 status=200 upstream=172.18.0.3:8000
+GET id=QffwacbT intento=12 status=200 upstream=172.18.0.3:8000
+GET id=QffwacbT intento=13 status=200 upstream=172.18.0.2:8000
+GET id=QffwacbT intento=14 status=200 upstream=172.18.0.3:8000
+GET id=QffwacbT intento=15 status=200 upstream=172.18.0.2:8000
+GET id=QffwacbT intento=16 status=200 upstream=172.18.0.2:8000
+GET id=QffwacbT intento=17 status=200 upstream=172.18.0.3:8000
+GET id=QffwacbT intento=18 status=200 upstream=172.18.0.3:8000
+GET id=QffwacbT intento=19 status=200 upstream=172.18.0.2:8000
+GET id=QffwacbT intento=20 status=200 upstream=172.18.0.3:8000
+GET id=cn8TyWqr intento=1 status=200 upstream=172.18.0.2:8000
+GET id=cn8TyWqr intento=2 status=200 upstream=172.18.0.2:8000
+GET id=cn8TyWqr intento=3 status=200 upstream=172.18.0.2:8000
+GET id=cn8TyWqr intento=4 status=200 upstream=172.18.0.2:8000
+GET id=cn8TyWqr intento=5 status=200 upstream=172.18.0.2:8000
+GET id=cn8TyWqr intento=6 status=200 upstream=172.18.0.2:8000
+GET id=cn8TyWqr intento=7 status=200 upstream=172.18.0.2:8000
+GET id=cn8TyWqr intento=8 status=200 upstream=172.18.0.2:8000
+GET id=cn8TyWqr intento=9 status=200 upstream=172.18.0.2:8000
+GET id=cn8TyWqr intento=10 status=200 upstream=172.18.0.3:8000
+GET id=cn8TyWqr intento=11 status=200 upstream=172.18.0.3:8000
+GET id=cn8TyWqr intento=12 status=200 upstream=172.18.0.3:8000
+GET id=cn8TyWqr intento=13 status=200 upstream=172.18.0.2:8000
+GET id=cn8TyWqr intento=14 status=200 upstream=172.18.0.2:8000
+GET id=cn8TyWqr intento=15 status=200 upstream=172.18.0.2:8000
+GET id=cn8TyWqr intento=16 status=200 upstream=172.18.0.3:8000
+GET id=cn8TyWqr intento=17 status=200 upstream=172.18.0.2:8000
+GET id=cn8TyWqr intento=18 status=200 upstream=172.18.0.3:8000
+GET id=cn8TyWqr intento=19 status=200 upstream=172.18.0.3:8000
+GET id=cn8TyWqr intento=20 status=200 upstream=172.18.0.2:8000
+GET id=GmrGxRKY intento=1 status=200 upstream=172.18.0.3:8000
+GET id=GmrGxRKY intento=2 status=200 upstream=172.18.0.2:8000
+GET id=GmrGxRKY intento=3 status=200 upstream=172.18.0.3:8000
+GET id=GmrGxRKY intento=4 status=200 upstream=172.18.0.2:8000
+GET id=GmrGxRKY intento=5 status=200 upstream=172.18.0.2:8000
+GET id=GmrGxRKY intento=6 status=200 upstream=172.18.0.3:8000
+GET id=GmrGxRKY intento=7 status=200 upstream=172.18.0.2:8000
+GET id=GmrGxRKY intento=8 status=200 upstream=172.18.0.2:8000
+GET id=GmrGxRKY intento=9 status=200 upstream=172.18.0.3:8000
+GET id=GmrGxRKY intento=10 status=200 upstream=172.18.0.3:8000
+GET id=GmrGxRKY intento=11 status=200 upstream=172.18.0.2:8000
+GET id=GmrGxRKY intento=12 status=200 upstream=172.18.0.3:8000
+GET id=GmrGxRKY intento=13 status=200 upstream=172.18.0.3:8000
+GET id=GmrGxRKY intento=14 status=200 upstream=172.18.0.3:8000
+GET id=GmrGxRKY intento=15 status=200 upstream=172.18.0.2:8000
+GET id=GmrGxRKY intento=16 status=200 upstream=172.18.0.3:8000
+GET id=GmrGxRKY intento=17 status=200 upstream=172.18.0.3:8000
+GET id=GmrGxRKY intento=18 status=200 upstream=172.18.0.3:8000
+GET id=GmrGxRKY intento=19 status=200 upstream=172.18.0.2:8000
+GET id=GmrGxRKY intento=20 status=200 upstream=172.18.0.3:8000
+GET id=ea1tdgls intento=1 status=200 upstream=172.18.0.2:8000
+GET id=ea1tdgls intento=2 status=200 upstream=172.18.0.2:8000
+GET id=ea1tdgls intento=3 status=200 upstream=172.18.0.3:8000
+GET id=ea1tdgls intento=4 status=200 upstream=172.18.0.3:8000
+GET id=ea1tdgls intento=5 status=200 upstream=172.18.0.3:8000
+GET id=ea1tdgls intento=6 status=200 upstream=172.18.0.3:8000
+GET id=ea1tdgls intento=7 status=200 upstream=172.18.0.2:8000
+GET id=ea1tdgls intento=8 status=200 upstream=172.18.0.2:8000
+GET id=ea1tdgls intento=9 status=200 upstream=172.18.0.3:8000
+GET id=ea1tdgls intento=10 status=200 upstream=172.18.0.2:8000
+GET id=ea1tdgls intento=11 status=200 upstream=172.18.0.2:8000
+GET id=ea1tdgls intento=12 status=200 upstream=172.18.0.2:8000
+GET id=ea1tdgls intento=13 status=200 upstream=172.18.0.2:8000
+GET id=ea1tdgls intento=14 status=200 upstream=172.18.0.3:8000
+GET id=ea1tdgls intento=15 status=200 upstream=172.18.0.3:8000
+GET id=ea1tdgls intento=16 status=200 upstream=172.18.0.2:8000
+GET id=ea1tdgls intento=17 status=200 upstream=172.18.0.2:8000
+GET id=ea1tdgls intento=18 status=200 upstream=172.18.0.2:8000
+GET id=ea1tdgls intento=19 status=200 upstream=172.18.0.2:8000
+GET id=ea1tdgls intento=20 status=200 upstream=172.18.0.2:8000
+GET id=0AD2CC0y intento=1 status=200 upstream=172.18.0.3:8000
+GET id=0AD2CC0y intento=2 status=200 upstream=172.18.0.2:8000
+GET id=0AD2CC0y intento=3 status=200 upstream=172.18.0.2:8000
+GET id=0AD2CC0y intento=4 status=200 upstream=172.18.0.3:8000
+GET id=0AD2CC0y intento=5 status=200 upstream=172.18.0.2:8000
+GET id=0AD2CC0y intento=6 status=200 upstream=172.18.0.3:8000
+GET id=0AD2CC0y intento=7 status=200 upstream=172.18.0.2:8000
+GET id=0AD2CC0y intento=8 status=200 upstream=172.18.0.2:8000
+GET id=0AD2CC0y intento=9 status=200 upstream=172.18.0.3:8000
+GET id=0AD2CC0y intento=10 status=200 upstream=172.18.0.3:8000
+GET id=0AD2CC0y intento=11 status=200 upstream=172.18.0.2:8000
+GET id=0AD2CC0y intento=12 status=200 upstream=172.18.0.3:8000
+GET id=0AD2CC0y intento=13 status=200 upstream=172.18.0.3:8000
+GET id=0AD2CC0y intento=14 status=200 upstream=172.18.0.3:8000
+GET id=0AD2CC0y intento=15 status=200 upstream=172.18.0.2:8000
+GET id=0AD2CC0y intento=16 status=200 upstream=172.18.0.2:8000
+GET id=0AD2CC0y intento=17 status=200 upstream=172.18.0.2:8000
+GET id=0AD2CC0y intento=18 status=200 upstream=172.18.0.3:8000
+GET id=0AD2CC0y intento=19 status=200 upstream=172.18.0.2:8000
+GET id=0AD2CC0y intento=20 status=200 upstream=172.18.0.3:8000
+=== Totales GET ===
+HTTP 200: 240
+=== Totales por replica ===
+HTTP 200|172.18.0.2:8000: 122
+HTTP 200|172.18.0.3:8000: 118
+**********************
+Fin de la transcripción de Windows PowerShell
+Hora de finalización: 20261130120926
+**********************

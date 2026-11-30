@@ -1,10 +1,56 @@
-Evidencia no ejecutada: Docker no está disponible en el entorno de ejecución
-(el comando `docker` no fue encontrado).
+﻿**********************
+Inicio de la transcripción de Windows PowerShell
+Hora de inicio: 20261130121221
+Nombre de usuario: DESKTOP-L1JIHF4\USER
+Usuario RunAs: DESKTOP-L1JIHF4\USER
+Nombre de la configuración: 
+Máquina: DESKTOP-L1JIHF4 (Microsoft Windows NT 10.0.26200.0)
+Aplicación host: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -ExecutionPolicy Bypass -File .\scripts\evidencia\02-persistencia.ps1
+Id. de proceso: 23292
+PSVersion: 5.1.26100.9818
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.9818
+BuildVersion: 10.0.26100.9818
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+=== Levantamiento inicial con 2 replicas API ===
 
-Salida esperada del script:
-- Levantamiento con 2 réplicas API.
-- Creación de un pedido.
-- Reinicio con `docker compose down` y `docker compose up` sin `-v`.
-- Consultas GET al pedido creado con status 200.
-- Reinicio con `docker compose down -v`.
-- Consulta GET posterior al pedido con status 404.
+
+POST creado id=WBYALw1G status=PREPARING
+=== Reinicio SIN -v: docker compose down && up ===
+
+
+=== Consultas GET despues del reinicio sin eliminar volumen ===
+GET id=WBYALw1G intento=1 status=200
+GET id=WBYALw1G intento=2 status=200
+GET id=WBYALw1G intento=3 status=200
+GET id=WBYALw1G intento=4 status=200
+GET id=WBYALw1G intento=5 status=200
+GET id=WBYALw1G intento=6 status=200
+GET id=WBYALw1G intento=7 status=200
+GET id=WBYALw1G intento=8 status=200
+GET id=WBYALw1G intento=9 status=200
+GET id=WBYALw1G intento=10 status=200
+GET id=WBYALw1G intento=11 status=200
+GET id=WBYALw1G intento=12 status=200
+GET id=WBYALw1G intento=13 status=200
+GET id=WBYALw1G intento=14 status=200
+GET id=WBYALw1G intento=15 status=200
+GET id=WBYALw1G intento=16 status=200
+GET id=WBYALw1G intento=17 status=200
+GET id=WBYALw1G intento=18 status=200
+GET id=WBYALw1G intento=19 status=200
+GET id=WBYALw1G intento=20 status=200
+GET 200 totales=20/20
+=== Reinicio con -v: docker compose down -v && up ===
+
+
+PS>ErrorTerminación(Invoke-WebRequest): "{"detail":"Pedido no encontrado"}"
+GET id=WBYALw1G despues de down -v status=404
+**********************
+Fin de la transcripción de Windows PowerShell
+Hora de finalización: 20261130121301
+**********************
