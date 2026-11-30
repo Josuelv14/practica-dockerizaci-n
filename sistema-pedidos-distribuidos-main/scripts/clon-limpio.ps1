@@ -5,6 +5,9 @@ New-Item -ItemType Directory -Force -Path $temp | Out-Null
 try {
     git -C $root clone . (Join-Path $temp "repo")
     Set-Location (Join-Path $temp "repo")
+    if (-not (Test-Path ".env.example") -and (Test-Path "sistema-pedidos-distribuidos-main\.env.example")) {
+        Set-Location "sistema-pedidos-distribuidos-main"
+    }
     if (-not (Test-Path ".env")) {
         Copy-Item ".env.example" ".env"
     }
