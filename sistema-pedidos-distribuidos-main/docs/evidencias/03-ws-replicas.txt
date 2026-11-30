@@ -1,0 +1,6 @@
+Evidencia no ejecutada: Docker no está disponible en el entorno de ejecución
+(el comando `docker` no fue encontrado).
+
+El script `scripts/evidencia/03-ws-replicas.py` abre un WebSocket por el proxy,
+crea un pedido y envía POST `/ready` varias veces, registrando réplica upstream
+y recepción o ausencia de `order_ready`.

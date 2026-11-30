@@ -1,0 +1,6 @@
+Evidencia no ejecutada: Docker no está disponible en el entorno de ejecución
+(el comando `docker` no fue encontrado).
+
+El script registra codigo HTTP y hora durante caidas manuales de una replica
+API, kitchen, billing y db. Repite claves para comprobar idempotencia al
+recuperarse y compara docker stop con docker kill.

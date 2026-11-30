@@ -1,0 +1,10 @@
+Evidencia no ejecutada: Docker no está disponible en el entorno de ejecución
+(el comando `docker` no fue encontrado).
+
+Salida esperada del script:
+- Levantamiento con 2 réplicas API.
+- Creación de un pedido.
+- Reinicio con `docker compose down` y `docker compose up` sin `-v`.
+- Consultas GET al pedido creado con status 200.
+- Reinicio con `docker compose down -v`.
+- Consulta GET posterior al pedido con status 404.

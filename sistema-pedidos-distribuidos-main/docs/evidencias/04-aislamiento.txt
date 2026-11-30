@@ -1,0 +1,5 @@
+Evidencia no ejecutada: Docker no está disponible en el entorno de ejecución
+(el comando `docker` no fue encontrado).
+
+El script registra docker compose ps, intentos desde el host a 50051, 50052 y
+5432, alcance desde api a billing, kitchen y db, y id de los procesos propios.

@@ -1,0 +1,5 @@
+Evidencia no ejecutada: Docker no está disponible en el entorno de ejecución
+(el comando `docker` no fue encontrado).
+
+El script ejecuta 30 solicitudes con 2 replicas y 30 con 3 replicas, mostrando
+X-Upstream-Addr en cada respuesta.
